@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+openpyxl
+python-multipart
+pytesseract
+pdf2image
+Pillow
