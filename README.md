@@ -12,8 +12,8 @@ A full-stack web application that accepts HDFC Bank PDF statements, parses every
 
 | Component | URL |
 |-----------|-----|
-| **Frontend** | *https://your-frontend.vercel.app* |
-| **Backend API** | *https://your-backend.onrender.com* |
+| **Frontend** | *[Frontend url](https://hdfc-k79m3eo3a-shabin2003s-projects.vercel.app/)* |
+| **Backend API** | *[https://your-backend.onrender.com](https://hdfc-bsa-backend.onrender.com/)* |
 
 > ⚠️ Replace with actual deployment URLs before submission.
 
